@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoGlow - 定价套餐</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="display: none;">
+        <symbol id="leaf" viewBox="0 0 512 512">
+            <path fill="currentColor" d="M464 256c0-114.87-93.13-208-208-208S48 141.13 48 256s93.13 208 208 208 208-93.13 208-208zM215.8 405.4l-79.8-79.8C128.9 318.7 128 309.5 128 304c0-13.26 10.75-24 24-24s24 10.74 24 24c0 2.45-.35 4.84-1.05 7.11l55.8 55.8c3.12 3.12 8.19 3.12 11.31 0l79.8-79.8c2.27-2.27 3.17-5.36 2.11-8.54-.38-1.24-.88-2.45-1.51-3.61-.63-1.17-1.42-2.26-2.34-3.27-1.86-1.86-4.41-2.84-7.07-2.84-4.42 0-8 3.58-8 8 0 2.66.98 5.21 2.84 7.07l9.41 9.41-71.6 71.6-9.41-9.41c-3.8-3.8-10.24-3.8-14.04 0l-63.59 63.59c-3.79 3.79-3.79 10.25 0 14.04l12.73 12.73c3.79 3.79 10.25 3.79 14.04 0l63.59-63.59c3.8-3.8 3.8-10.24 0-14.04l-9.41-9.41 55.8-55.8c2.28-2.28 5.37-3.18 8.54-2.11 3.18 1.06 5.86 3.17 7.48 5.79l19.19 32.09c1.97 3.28 5.91 5.11 9.7 5.11 6.63 0 12-5.37 12-12 0-3.79-1.83-7.73-5.11-9.7l-32.09-19.19c-3.24-1.94-5.53-5.15-6.47-8.88z"/>
+        </symbol>
+        <symbol id="truck" viewBox="0 0 512 512">
+            <path fill="currentColor" d="M480 192H160v-48c0-26.51-21.49-48-48-48H48C21.49 96 0 117.49 0 144v192c0 26.51 21.49 48 48 48h16c13.25 0 24-10.75 24-24v-8c0-13.25 10.75-24 24-24h288c13.25 0 24 10.75 24 24v8c0 13.25 10.75 24 24 24h16c26.51 0 48-21.49 48-48V240c0-26.51-21.49-48-48-48zm-48 128c0 4.42-3.58 8-8 8H80c-4.42 0-8-3.58-8-8v-32c0-4.42 3.58-8 8-8h344c4.42 0 8 3.58 8 8v32zm0-128c0 4.42-3.58 8-8 8H160c-4.42 0-8-3.58-8-8v-16c0-4.42 3.58-8 8-8h272c4.42 0 8 3.58 8 8v16z"/>
+        </symbol>
+        <symbol id="shield" viewBox="0 0 512 512">
+            <path fill="currentColor" d="M512 192c0-88.22-71.78-160-160-160H160C71.78 32 0 103.78 0 192v224c0 26.51 21.49 48 48 48h416c26.51 0 48-21.49 48-48V192zm-224 0v192c0 8.84-7.16 16-16 16h-32c-8.84 0-16-7.16-16-16V192c0-8.84 7.16-16 16-16h32c8.84 0 16 7.16 16 16z"/>
+        </symbol>
+        <symbol id="undo" viewBox="0 0 512 512">
+            <path fill="currentColor" d="M480 256c0-114.87-93.13-208-208-208S64 141.13 64 256s93.13 208 208 208 208-93.13 208-208zm-208 176c-97.04 0-176-78.96-176-176S150.96 80 248 80s176 78.96 176 176-78.96 176-176 176zm64-176c0-17.67-14.33-32-32-32s-32 14.33-32 32 14.33 32 32 32 32-14.33 32-32z"/>
+        </symbol>
+        <symbol id="headphones" viewBox="0 0 512 512">
+            <path fill="currentColor" d="M256 32C114.6 32 0 146.6 0 288v144c0 26.51 21.49 48 48 48h416c26.51 0 48-21.49 48-48V288c0-141.4-114.6-256-256-256zm-96 192c0-35.35 28.65-64 64-64s64 28.65 64 64v112c0 35.35-28.65 64-64 64s-64-28.65-64-64V224zm192 0c0-35.35 28.65-64 64-64s64 28.65 64 64v112c0 35.35-28.65 64-64 64s-64-28.65-64-64V224z"/>
+        </symbol>
+    </svg>
+
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <svg class="icon" style="width: 32px; height: 32px; margin-right: 8px;">
+                    <use href="#leaf" xlink:href="#leaf"></use>
+                </svg> EcoGlow
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于我们</a></li>
+                <li><a href="products.html">产品服务</a></li>
+                <li><a href="pricing.html">定价套餐</a></li>
+                <li><a href="testimonials.html">客户评价</a></li>
+                <li><a href="contact.html">联系我们</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="pricing-page">
+        <div class="container">
+            <h1>选择适合您的套餐</h1>
+            
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <h3>入门套餐</h3>
+                    <div class="price">¥999</div>
+                    <div class="period">一次性购买</div>
+                    <ul>
+                        <li>智能植物台灯 x1</li>
+                        <li>基础版手机App</li>
+                        <li>1年质保服务</li>
+                        <li>免费配送服务</li>
+                        <li>在线客服支持</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">立即购买</a>
+                </div>
+
+                <div class="pricing-card popular">
+                    <h3>家庭套餐</h3>
+                    <div class="price">¥2999</div>
+                    <div class="period">一次性购买</div>
+                    <ul>
+                        <li>智能植物台灯 x2</li>
+                        <li>太阳能智能恒温器 x1</li>
+                        <li>智能空气净化器 x1</li>
+                        <li>智能节水系统 x1</li>
+                        <li>高级版手机App</li>
+                        <li>3年质保服务</li>
+                        <li>免费安装服务</li>
+                        <li>7x24小时专属客服</li>
+                        <li>免费产品升级</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">立即购买</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>豪华套餐</h3>
+                    <div class="price">¥5999</div>
+                    <div class="period">一次性购买</div>
+                    <ul>
+                        <li>全系列产品各 x1</li>
+                        <li>旗舰版手机App</li>
+                        <li>5年质保服务</li>
+                        <li>VIP上门安装</li>
+                        <li>专属客户经理</li>
+                        <li>优先新品体验</li>
+                        <li>免费定期维护</li>
+                        <li>环保积分奖励</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">立即购买</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>企业套餐</h3>
+                    <div class="price">定制报价</div>
+                    <div class="period">按需定制</div>
+                    <ul>
+                        <li>定制化解决方案</li>
+                        <li>批量采购优惠</li>
+                        <li>专属技术支持</li>
+                        <li>企业培训服务</li>
+                        <li>定制品牌方案</li>
+                        <li>长期合作协议</li>
+                        <li>绿色认证支持</li>
+                        <li>专属折扣优惠</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">联系我们</a>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem; padding: 2rem; background: white; border-radius: 15px;">
+                <h3 style="color: #2d5a3d; margin-bottom: 1rem;">为什么选择 EcoGlow？</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem;">
+                    <div>
+                        <svg class="icon" style="width: 32px; height: 32px; color: #2d5a3d;">
+                        <use href="#truck" xlink:href="#truck"></use>
+                    </svg>
+                        <p>全国免费配送</p>
+                    </div>
+                    <div>
+                        <svg class="icon" style="width: 32px; height: 32px; color: #2d5a3d;">
+                        <use href="#shield" xlink:href="#shield"></use>
+                    </svg>
+                        <p>品质保证</p>
+                    </div>
+                    <div>
+                        <svg class="icon" style="width: 32px; height: 32px; color: #2d5a3d;">
+                        <use href="#undo" xlink:href="#undo"></use>
+                    </svg>
+                        <p>30天无忧退换</p>
+                    </div>
+                    <div>
+                        <svg class="icon" style="width: 32px; height: 32px; color: #2d5a3d;">
+                        <use href="#headphones" xlink:href="#headphones"></use>
+                    </svg>
+                        <p>专业售后支持</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 EcoGlow. 创造更美好的绿色生活.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
